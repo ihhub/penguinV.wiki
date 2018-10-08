@@ -12,3 +12,4 @@ Only **one issue** per _**one**_ pull request. Ideally one commit per pull reque
 * tbelaire
 * arcrode
 * mexchip
+* NFM-8
