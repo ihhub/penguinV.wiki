@@ -14,3 +14,4 @@ Only **one issue** per _**one**_ pull request. Ideally one commit per pull reque
 * mexchip
 * NFM-8
 * hrishabh23
+* 0x72D0
