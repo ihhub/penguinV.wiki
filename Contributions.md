@@ -20,3 +20,4 @@ Only **one issue** per _**one**_ pull request. Ideally one commit per pull reque
 * dainmiller
 * coderdecoder01
 * moeharuna
+* yannlabou
