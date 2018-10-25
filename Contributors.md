@@ -21,3 +21,4 @@ All contributions are very welcomed and every contributor must be awarded by put
 * yannlabou
 * Captain-DarkO
 * MatthewMcGonagle
+* d6thsense
