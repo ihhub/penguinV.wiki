@@ -25,3 +25,4 @@ All contributions are very welcomed and every contributor must be awarded by put
 * ya1gaurav
 * lrm25
 * dianarg
+* kgorecki
