@@ -7,6 +7,7 @@ We target `C++14`??? As stated in README.md file under Requirements section we n
 Recommended line length is 150 symbols. Most of the code in the library is written with such line length.
 
 ## Naming
+We do not use Hungarian style of variables or function naming.
 
 ## Indentation
 Use spaces, not tabs. Tabs should only appear in files that require them for semantic meaning, like Makefiles.
@@ -20,7 +21,7 @@ if (condition) // seems valid as it's a boolean
 if (!ptr) // tricky but probably acceptable
     return;
 
-if (!count) // not allowed at all for integers
+if (!count) // not allowed for integers
     return;
 ```
 or
@@ -44,3 +45,13 @@ Only one line comments are allow to make easier track of commented code.
 
 ## NULL usage
 We do not encourage developers to use `NULL` macro. Instead of this we should use `nullptr`.
+
+## static
+
+## unnamed namespace
+
+## auto
+
+## File structure
+
+## Header inclusion
