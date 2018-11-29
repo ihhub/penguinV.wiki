@@ -41,3 +41,6 @@ if (count == 0)
 
 ## Comments
 Only one line comments are allow to make easier track of commented code.
+
+## NULL usage
+We do not encourage developers to use `NULL` macro. Instead of this we should use `nullptr`.
