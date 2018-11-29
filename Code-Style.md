@@ -37,3 +37,6 @@ if (count == 0)
 ## Pointers and References
 
 ## Exceptions and Error Handling
+
+## Comments
+Only one line comments are allow to make easier track of commented code.
