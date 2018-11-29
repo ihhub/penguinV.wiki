@@ -4,7 +4,7 @@ Before writing any chunk of code we recommend to read this document to understan
 We target `C++14`??? As stated in README.md file under Requirements section we need `C++11`.
 
 ## Line Length
-Recommended line length is 150 symbols.
+Recommended line length is 150 symbols. Most of the code in the library is written with such line length.
 
 ## Naming
 
@@ -14,24 +14,24 @@ The indent size is 4 spaces.
 
 ## Conditionals
 ```
-if (condition)
+if (condition) // seems valid as it's a boolean
     doIt();
 
-if (!ptr)
+if (!ptr) // tricky but probably acceptable
     return;
 
-if (!count)
+if (!count) // not allowed at all for integers
     return;
 ```
 or
 ```
-if (condition == true)
+if (condition == true) // good but redundant
     doIt();
 
-if (ptr == NULL)
+if (ptr == nullptr) // valid and understandable
     return;
 
-if (count == 0)
+if (count == 0) // valid and understandable
     return;
 ```
 
