@@ -4,6 +4,7 @@ Before writing any chunk of code we recommend to read this document to understan
 We target `C++14`???
 
 ## Line Length
+Recommended line length is 150 symbols.
 
 ## Naming
 
