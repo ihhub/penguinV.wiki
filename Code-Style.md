@@ -1,0 +1,39 @@
+Before writing any chunk of code we recommend to read this document to understand code style which we use in the development of the project. This document is not a strict set of rules, it is just a guide for development.
+
+## C++ Standard Version
+We target `C++14`???
+
+## Line Length
+
+## Naming
+
+## Indentation
+Use spaces, not tabs. Tabs should only appear in files that require them for semantic meaning, like Makefiles.
+The indent size is 4 spaces.
+
+## Conditionals
+```
+if (condition)
+    doIt();
+
+if (!ptr)
+    return;
+
+if (!count)
+    return;
+```
+or
+```
+if (condition == true)
+    doIt();
+
+if (ptr == NULL)
+    return;
+
+if (count == 0)
+    return;
+```
+
+## Pointers and References
+
+## Exceptions and Error Handling
