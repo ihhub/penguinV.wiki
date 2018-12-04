@@ -47,8 +47,30 @@ Only one line comments are allow to make easier track of commented code.
 We do not encourage developers to use `NULL` macro. Instead of this we should use `nullptr`.
 
 ## static
+Please use `static` as low as possible. Putting static variables inside headers is allowed only in very special cases.
 
 ## unnamed namespace
+All source code which is independent from header file should be located in unnamed namespace so that it's easier to locate such code. This namespace must be located just after inclusions of headers.
+```cpp
+#include "headher1.h"
+#include "headher2.h"
+
+namespace
+{
+    const int overallLimit = 10;
+    bool isGood(int a)
+    {
+       return a != 0;
+    }
+}
+
+Class1::Class1()
+{
+}
+
+...
+
+```
 
 ## auto
 
