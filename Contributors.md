@@ -1,13 +1,8 @@
 All contributions are very welcomed and every contributor must be awarded by putting their names on this page.
 
-## Owners:
-* ihhub
-
-## Collaborators:
-* yannlabou
-
 ## Contributors:
 * ihhub
+* yannlabou
 * syclik
 * platipo
 * rab-h-sonmai
