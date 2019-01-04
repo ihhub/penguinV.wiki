@@ -1,9 +1,9 @@
 All contributions are very welcomed and every contributor must be awarded by putting their names on this page.
 
-## Owner
+## Owners:
 * ihhub
 
-## Collaborators
+## Collaborators:
 * yannlabou
 
 ## Contributors:
