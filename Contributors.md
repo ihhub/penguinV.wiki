@@ -1,5 +1,11 @@
 All contributions are very welcomed and every contributor must be awarded by putting their names on this page.
 
+## Owner
+* ihhub
+
+## Collaborators
+* yannlabou
+
 ## Contributors:
 * ihhub
 * syclik
@@ -18,7 +24,6 @@ All contributions are very welcomed and every contributor must be awarded by put
 * dainmiller
 * coderdecoder01
 * moeharuna
-* yannlabou
 * Captain-DarkO
 * MatthewMcGonagle
 * d6thsense
