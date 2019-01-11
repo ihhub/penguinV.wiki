@@ -3,6 +3,7 @@ All contributions are very welcomed and every contributor must be awarded by put
 ## Contributors:
 * ihhub
 * yannlabou
+* 0x72D0
 * syclik
 * platipo
 * rab-h-sonmai
@@ -13,7 +14,6 @@ All contributions are very welcomed and every contributor must be awarded by put
 * mexchip
 * NFM-8
 * hrishabh23
-* 0x72D0
 * rithvikp1998
 * hrishabh23
 * dainmiller
