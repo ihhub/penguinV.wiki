@@ -33,3 +33,4 @@ All contributions are very welcomed and every contributor must be awarded by put
 * FrankJWH
 * theoniko
 * 0x24D
+* fullset
