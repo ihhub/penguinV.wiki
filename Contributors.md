@@ -34,3 +34,4 @@ All contributions are very welcomed and every contributor must be awarded by put
 * theoniko
 * 0x24D
 * fullset
+* davidwilson3
