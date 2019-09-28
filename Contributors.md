@@ -35,3 +35,4 @@ All contributions are very welcomed and every contributor must be awarded by put
 * 0x24D
 * fullset
 * davidwilson3
+* josephnicholas
