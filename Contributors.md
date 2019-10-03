@@ -37,3 +37,4 @@ All contributions are very welcomed and every contributor must be awarded by put
 * davidwilson3
 * josephnicholas
 * akhilgeothom
+* gumeo
